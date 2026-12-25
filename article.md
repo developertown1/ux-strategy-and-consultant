@@ -62,7 +62,7 @@ Developing successful digital products requires a combination of user understand
 
 Organisations looking to improve their digital experiences can benefit from working with experienced technology professionals. Developer Town brings together design and technology expertise to help businesses plan and build effective digital solutions.
 
-As an experienced IT firm in Indianapolis, DeveloperTown supports organisations seeking innovative approaches to product design, technology consulting, and software development.
+As an experienced [IT firm in Indianapolis](https://developertown.com/), DeveloperTown supports organisations seeking innovative approaches to product design, technology consulting, and software development.
 
 ## Frequently Asked Questions
 
